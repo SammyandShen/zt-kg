@@ -9098,6 +9098,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "英伟达供应链": {
+  "type": "attribute",
+  "status": "candidate"
+ },
  "英伟达概念": {
   "type": "attribute",
   "status": "retired"
@@ -9208,6 +9212,10 @@
   "type": "attribute",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "长春光机所背景": {
+  "type": "attribute",
+  "status": "candidate"
  },
  "长江产业集团": {
   "type": "attribute",
@@ -10758,6 +10766,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "半导体在手订单": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "半导体订单": {
   "type": "catalyst",
   "status": "candidate"
@@ -11067,6 +11079,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "回购推进": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "回购提议": {
   "type": "catalyst",
@@ -12289,6 +12305,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "硅片涨价": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "硅片订单饱满": {
   "type": "catalyst",
@@ -16030,6 +16050,10 @@
   "type": "event",
   "status": "retired"
  },
+ "拟收购富创优越": {
+  "type": "event",
+  "status": "candidate"
+ },
  "拟收购岚创科技": {
   "type": "event",
   "status": "candidate",
@@ -16137,6 +16161,10 @@
   "type": "event",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "拟收购江阴天力": {
+  "type": "event",
+  "status": "candidate"
  },
  "拟收购沧州隆泰迪53%股权": {
   "type": "event",
@@ -16307,6 +16335,10 @@
   "type": "event",
   "status": "retired",
   "llm": "claude-sonnet-5"
+ },
+ "拟收购银球科技": {
+  "type": "event",
+  "status": "candidate"
  },
  "拟收购锡业资产": {
   "type": "event",
@@ -17038,6 +17070,10 @@
   "type": "event",
   "status": "retired",
   "llm": "claude-sonnet-5"
+ },
+ "智谱合作": {
+  "type": "event",
+  "status": "candidate"
  },
  "智谱投资": {
   "type": "event",
@@ -17849,6 +17885,10 @@
  "算力租赁涨价": {
   "type": "event",
   "status": "retired"
+ },
+ "算力租赁澄清": {
+  "type": "event",
+  "status": "candidate"
  },
  "管理层收购": {
   "type": "event",
@@ -18997,6 +19037,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "3DIC研发": {
+  "type": "product",
+  "status": "candidate"
  },
  "3D建筑打印": {
   "type": "product",
@@ -21370,6 +21414,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "NAO新品": {
+  "type": "product",
+  "status": "candidate"
+ },
  "NFC果汁": {
   "type": "product",
   "status": "candidate"
@@ -22164,6 +22212,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "UPS电源": {
+  "type": "product",
+  "status": "candidate"
+ },
  "UTG折叠屏贴合": {
   "type": "product",
   "status": "candidate"
@@ -22198,6 +22250,10 @@
   "status": "candidate"
  },
  "VNA矢量网络分析仪": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "VR/AR": {
   "type": "product",
   "status": "candidate"
  },
@@ -22628,6 +22684,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "丝杠零部件": {
+  "type": "product",
+  "status": "candidate"
+ },
  "丝绸": {
   "type": "product",
   "status": "candidate"
@@ -22879,6 +22939,14 @@
   "status": "candidate"
  },
  "中药饮片": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "中证A100调入": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "中证A500调入": {
   "type": "product",
   "status": "candidate"
  },
@@ -23233,6 +23301,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "交易异常波动": {
+  "type": "product",
+  "status": "candidate"
+ },
  "交通机器人": {
   "type": "product",
   "status": "candidate"
@@ -23576,6 +23648,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "传动系统": {
+  "type": "product",
+  "status": "candidate"
+ },
  "传动轴": {
   "type": "product",
   "status": "candidate",
@@ -23762,6 +23838,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "佳贤通信": {
+  "type": "product",
+  "status": "candidate"
+ },
  "供冷": {
   "type": "product",
   "status": "candidate"
@@ -23842,6 +23922,10 @@
   "status": "candidate"
  },
  "保健酒外销": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "保利民爆": {
   "type": "product",
   "status": "candidate"
  },
@@ -24872,6 +24956,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "光通信CPO": {
+  "type": "product",
+  "status": "candidate"
+ },
  "光通信上游": {
   "type": "product",
   "status": "candidate"
@@ -25243,6 +25331,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "关联交易": {
+  "type": "product",
+  "status": "candidate"
+ },
  "关节减速器": {
   "type": "product",
   "status": "candidate",
@@ -25264,6 +25356,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "具身智能控制器": {
+  "type": "product",
+  "status": "candidate"
  },
  "具身智能数据": {
   "type": "product",
@@ -25611,6 +25707,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "农业机械": {
+  "type": "product",
+  "status": "candidate"
  },
  "农业种业": {
   "type": "product",
@@ -26471,6 +26571,10 @@
   "status": "candidate"
  },
  "化肥农药": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "化肥尿素": {
   "type": "product",
   "status": "candidate"
  },
@@ -27833,6 +27937,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "听花酒": {
+  "type": "product",
+  "status": "candidate"
+ },
  "启元量产": {
   "type": "product",
   "status": "candidate"
@@ -28477,6 +28585,10 @@
   "status": "candidate"
  },
  "图书增长": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "圆台磨床": {
   "type": "product",
   "status": "candidate"
  },
@@ -30842,6 +30954,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "并购英诺达": {
+  "type": "product",
+  "status": "candidate"
+ },
  "并购落地": {
   "type": "product",
   "status": "candidate"
@@ -30851,6 +30967,10 @@
   "status": "candidate"
  },
  "并购重启": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "并购重组恢复审核": {
   "type": "product",
   "status": "candidate"
  },
@@ -34943,6 +35063,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "机器人专用轴承": {
+  "type": "product",
+  "status": "candidate"
+ },
  "机器人业务": {
   "type": "product",
   "status": "candidate"
@@ -34952,6 +35076,10 @@
   "status": "candidate"
  },
  "机器人乐队": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "机器人产线": {
   "type": "product",
   "status": "candidate"
  },
@@ -35232,6 +35360,10 @@
   "llm": "claude-sonnet-5"
  },
  "机场运营": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "机床": {
   "type": "product",
   "status": "candidate"
  },
@@ -35807,6 +35939,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "橡胶履带": {
+  "type": "product",
+  "status": "candidate"
+ },
  "橡胶机械": {
   "type": "product",
   "status": "candidate",
@@ -35867,6 +36003,10 @@
   "status": "candidate"
  },
  "此前一度触及面值退市": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "此前实控人被刑拘": {
   "type": "product",
   "status": "candidate"
  },
@@ -36593,6 +36733,10 @@
   "status": "candidate"
  },
  "汽车动力": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "汽车压铸": {
   "type": "product",
   "status": "candidate"
  },
@@ -37410,6 +37554,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "海参全产业链": {
+  "type": "product",
+  "status": "candidate"
+ },
  "海参养殖": {
   "type": "product",
   "status": "candidate"
@@ -37528,6 +37676,10 @@
   "status": "candidate"
  },
  "海外权益": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "海外毛利率改善": {
   "type": "product",
   "status": "candidate"
  },
@@ -37851,6 +38003,10 @@
   "status": "candidate"
  },
  "液冷产品": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "液冷全链条": {
   "type": "product",
   "status": "candidate"
  },
@@ -38310,6 +38466,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "滚动功能部件": {
+  "type": "product",
+  "status": "candidate"
+ },
  "滚动部件": {
   "type": "product",
   "status": "candidate"
@@ -38485,6 +38645,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "灵巧手模组": {
+  "type": "product",
+  "status": "candidate"
  },
  "灵巧手电机": {
   "type": "product",
@@ -40350,6 +40514,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "电子元器件配件": {
+  "type": "product",
+  "status": "candidate"
+ },
  "电子分销": {
   "type": "product",
   "status": "candidate",
@@ -40688,6 +40856,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "电梯物联网": {
+  "type": "product",
+  "status": "candidate"
+ },
  "电梯部件": {
   "type": "product",
   "status": "candidate"
@@ -40936,6 +41108,10 @@
   "status": "candidate"
  },
  "电表": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "电视剧发行": {
   "type": "product",
   "status": "candidate"
  },
@@ -41335,6 +41511,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "知识产权许可": {
+  "type": "product",
+  "status": "candidate"
+ },
  "知识产权运营": {
   "type": "product",
   "status": "candidate"
@@ -41579,6 +41759,10 @@
   "status": "candidate"
  },
  "破碎筛分设备": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "砷化镓晶片": {
   "type": "product",
   "status": "candidate"
  },
@@ -42087,6 +42271,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "科研试剂": {
+  "type": "product",
+  "status": "candidate"
+ },
  "租售同权": {
   "type": "product",
   "status": "candidate"
@@ -42425,6 +42613,10 @@
   "status": "candidate"
  },
  "算力布局": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "算力建设": {
   "type": "product",
   "status": "candidate"
  },
@@ -45431,6 +45623,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "超声波燃气表": {
+  "type": "product",
+  "status": "candidate"
+ },
  "超声诊断": {
   "type": "product",
   "status": "candidate"
@@ -46009,6 +46205,10 @@
   "status": "candidate"
  },
  "轴承保持架": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "轴承套圈": {
   "type": "product",
   "status": "candidate"
  },
@@ -48314,6 +48514,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "长链二元酸": {
+  "type": "product",
+  "status": "candidate"
+ },
  "长飞光纤": {
   "type": "product",
   "status": "candidate"
@@ -48866,6 +49070,10 @@
   "status": "candidate"
  },
  "音视频产品": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "音视频处理ASIC芯片": {
   "type": "product",
   "status": "candidate"
  },
@@ -49862,6 +50070,10 @@
   "llm": "claude-sonnet-5"
  },
  "高纯石英砂": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "高纯钡盐": {
   "type": "product",
   "status": "candidate"
  },
@@ -53239,5 +53451,65 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
+ },
+ "工业数字化": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "数字基础设施": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "电子元器件": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "工业设备零部件": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "电子信息工程服务": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "垂直行业信息化": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "热管理系统": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "铸锻件": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "机器人产业": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "航空零部件制造": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "传动部件": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "轨道交通设备": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
  }
 }
