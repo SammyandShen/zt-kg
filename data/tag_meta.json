@@ -8987,6 +8987,10 @@
   "radar": "2026-08-06·1源2日",
   "llm": "claude-sonnet-5"
  },
+ "百草枯龙头": {
+  "type": "attribute",
+  "status": "candidate"
+ },
  "短期超跌": {
   "type": "attribute",
   "status": "candidate",
@@ -10968,6 +10972,10 @@
   "type": "catalyst",
   "status": "candidate"
  },
+ "可转债募投": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "可转债募投结项": {
   "type": "catalyst",
   "status": "candidate"
@@ -12306,6 +12314,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "矿用轮胎涨价": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "硅片涨价": {
   "type": "catalyst",
   "status": "candidate"
@@ -12572,6 +12584,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "解禁落地": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "订单": {
   "type": "catalyst",
@@ -12896,6 +12912,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "铜箔订单提升": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "铝价上涨": {
   "type": "catalyst",
   "status": "candidate",
@@ -13068,6 +13088,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "高性能HDI扩产": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "高派息": {
   "type": "catalyst",
@@ -13326,6 +13350,10 @@
  "IDC转型": {
   "type": "event",
   "status": "retired"
+ },
+ "IFM转型": {
+  "type": "event",
+  "status": "candidate"
  },
  "JK07临床数据": {
   "type": "event",
@@ -19136,6 +19164,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "6G印制板": {
+  "type": "product",
+  "status": "candidate"
+ },
  "6G天线": {
   "type": "product",
   "status": "candidate",
@@ -20896,6 +20928,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "HVLP5送样": {
+  "type": "product",
+  "status": "candidate"
+ },
  "HVLP铜箔": {
   "type": "product",
   "status": "candidate"
@@ -22522,6 +22558,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "上交所恢复审核": {
+  "type": "product",
+  "status": "candidate"
+ },
  "上交所通报": {
   "type": "product",
   "status": "candidate"
@@ -23009,6 +23049,10 @@
   "status": "candidate"
  },
  "临床进展": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "临时股东会": {
   "type": "product",
   "status": "candidate"
  },
@@ -23875,6 +23919,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "供热特许经营": {
+  "type": "product",
+  "status": "candidate"
  },
  "供能": {
   "type": "product",
@@ -25420,6 +25468,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "兽药": {
+  "type": "product",
+  "status": "candidate"
+ },
  "兽药饲料": {
   "type": "product",
   "status": "candidate"
@@ -26584,6 +26636,10 @@
   "llm": "claude-sonnet-5"
  },
  "北京地产": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "北斗应用": {
   "type": "product",
   "status": "candidate"
  },
@@ -27818,6 +27874,10 @@
   "status": "candidate"
  },
  "口腔种植": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "古方养生": {
   "type": "product",
   "status": "candidate"
  },
@@ -29794,6 +29854,10 @@
   "status": "candidate"
  },
  "存量房检测": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "存量盘活": {
   "type": "product",
   "status": "candidate"
  },
@@ -32042,6 +32106,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "担保": {
+  "type": "product",
+  "status": "candidate"
+ },
  "拉链业务": {
   "type": "product",
   "status": "candidate",
@@ -32083,6 +32151,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "拟并购嘉信立恒": {
+  "type": "product",
+  "status": "candidate"
+ },
  "拟投GPU": {
   "type": "product",
   "status": "candidate"
@@ -32100,6 +32172,10 @@
   "status": "candidate"
  },
  "拟购PEEK": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "拟购买中稀凉山51%股权": {
   "type": "product",
   "status": "candidate"
  },
@@ -35245,6 +35321,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "机器人磁材": {
+  "type": "product",
+  "status": "candidate"
+ },
  "机器人系统集成": {
   "type": "product",
   "status": "candidate"
@@ -36658,6 +36738,10 @@
   "status": "candidate"
  },
  "池底清洁器": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "污泥处理": {
   "type": "product",
   "status": "candidate"
  },
@@ -42036,6 +42120,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "磁组件": {
+  "type": "product",
+  "status": "candidate"
+ },
  "磁选装备": {
   "type": "product",
   "status": "candidate"
@@ -44924,6 +45012,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "葡萄基地": {
+  "type": "product",
+  "status": "candidate"
+ },
  "葡萄酒": {
   "type": "product",
   "status": "candidate"
@@ -47596,6 +47688,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "铜价下行": {
+  "type": "product",
+  "status": "candidate"
+ },
  "铜冶炼": {
   "type": "product",
   "status": "candidate",
@@ -47913,6 +48009,10 @@
   "status": "candidate"
  },
  "铟金属": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "铟靶新材": {
   "type": "product",
   "status": "candidate"
  },
@@ -48238,6 +48338,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "锂锰扣式电池": {
+  "type": "product",
+  "status": "candidate"
  },
  "锅炉发电": {
   "type": "product",
@@ -50411,6 +50515,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "黄金拉丝": {
+  "type": "product",
+  "status": "candidate"
  },
  "黄金珠宝数字化": {
   "type": "product",
