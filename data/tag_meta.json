@@ -53177,6 +53177,11 @@
   "status": "candidate",
   "radar": "2026-11-02·1源2日"
  },
+ "传动部件": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
  "光学光电": {
   "type": "unknown",
   "status": "candidate",
@@ -53227,10 +53232,25 @@
   "status": "candidate",
   "radar": "2026-09-01·1源2日"
  },
+ "垂直行业信息化": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
  "大盘价值": {
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-19·1源2日"
+ },
+ "工业数字化": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "工业设备零部件": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
  },
  "微盘精选": {
   "type": "unknown",
@@ -53241,6 +53261,11 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-10·1源2日"
+ },
+ "数字基础设施": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
  },
  "数据中心建设运营": {
   "type": "unknown",
@@ -53297,6 +53322,11 @@
   "status": "candidate",
   "radar": "2026-08-31·1源2日"
  },
+ "机器人产业": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
  "液冷散热产品": {
   "type": "unknown",
   "status": "candidate",
@@ -53307,6 +53337,11 @@
   "status": "candidate",
   "radar": "2026-08-31·1源2日"
  },
+ "热管理系统": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
  "生物制药": {
   "type": "unknown",
   "status": "candidate",
@@ -53316,6 +53351,16 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-10-16·1源2日"
+ },
+ "电子信息工程服务": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
+ "电子元器件": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
  },
  "疫苗": {
   "type": "unknown",
@@ -53397,6 +53442,11 @@
   "status": "candidate",
   "radar": "2026-09-02·1源2日"
  },
+ "航空零部件制造": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
  "证金持股": {
   "type": "unknown",
   "status": "candidate",
@@ -53406,6 +53456,11 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-09-01·1源2日"
+ },
+ "轨道交通设备": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
  },
  "输配电装备": {
   "type": "unknown",
@@ -53432,6 +53487,11 @@
   "status": "candidate",
   "radar": "2026-09-01·1源2日"
  },
+ "铸锻件": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
  "长期破净": {
   "type": "unknown",
   "status": "candidate",
@@ -53451,65 +53511,5 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
- },
- "工业数字化": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "数字基础设施": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "电子元器件": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "工业设备零部件": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "电子信息工程服务": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "垂直行业信息化": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "热管理系统": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "铸锻件": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "机器人产业": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "航空零部件制造": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "传动部件": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
- },
- "轨道交通设备": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
  }
 }
