@@ -8217,6 +8217,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "供应偏紧": {
+  "type": "attribute",
+  "status": "candidate"
+ },
  "供应链": {
   "type": "attribute",
   "status": "candidate"
@@ -13868,6 +13872,10 @@
   "type": "event",
   "status": "retired"
  },
+ "人形机器人传闻澄清": {
+  "type": "event",
+  "status": "candidate"
+ },
  "人形机器人规划": {
   "type": "event",
   "status": "retired",
@@ -16263,6 +16271,10 @@
   "type": "event",
   "status": "candidate"
  },
+ "拟收购航宇九天": {
+  "type": "event",
+  "status": "candidate"
+ },
  "拟收购芬能": {
   "type": "event",
   "status": "retired",
@@ -17025,6 +17037,10 @@
   "type": "event",
   "status": "retired",
   "llm": "claude-sonnet-5"
+ },
+ "昇腾概念澄清": {
+  "type": "event",
+  "status": "candidate"
  },
  "明德二期投产": {
   "type": "event",
@@ -20985,6 +21001,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "IDC及云计算": {
+  "type": "product",
+  "status": "candidate"
+ },
  "IDC应用": {
   "type": "product",
   "status": "candidate",
@@ -22826,6 +22846,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "中国移动协同": {
+  "type": "product",
+  "status": "candidate"
+ },
  "中国航展": {
   "type": "product",
   "status": "candidate"
@@ -23016,6 +23040,10 @@
   "status": "candidate"
  },
  "中韩自贸区": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "中餐申遗": {
   "type": "product",
   "status": "candidate"
  },
@@ -23261,6 +23289,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "云端AI芯片": {
+  "type": "product",
+  "status": "candidate"
+ },
  "云网AI安全": {
   "type": "product",
   "status": "candidate"
@@ -23346,6 +23378,10 @@
   "status": "candidate"
  },
  "交易异常波动": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "交通AI": {
   "type": "product",
   "status": "candidate"
  },
@@ -25419,6 +25455,10 @@
   "status": "candidate"
  },
  "具身智能测试": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "具身智能送样": {
   "type": "product",
   "status": "candidate"
  },
@@ -27755,6 +27795,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "双课题入选": {
+  "type": "product",
+  "status": "candidate"
+ },
  "双龙头格局": {
   "type": "product",
   "status": "candidate"
@@ -28160,6 +28204,10 @@
   "status": "candidate"
  },
  "商业地产": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "商业地产租赁": {
   "type": "product",
   "status": "candidate"
  },
@@ -28799,6 +28847,10 @@
   "llm": "claude-sonnet-5"
  },
  "城市运营": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "城轨鸿": {
   "type": "product",
   "status": "candidate"
  },
@@ -31761,6 +31813,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "成飞": {
+  "type": "product",
+  "status": "candidate"
+ },
  "战投引入": {
   "type": "product",
   "status": "candidate"
@@ -32810,6 +32866,10 @@
   "status": "candidate"
  },
  "数据确权": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "数据算力": {
   "type": "product",
   "status": "candidate"
  },
@@ -34548,6 +34608,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "智能体安全": {
+  "type": "product",
+  "status": "candidate"
+ },
  "智能体应用": {
   "type": "product",
   "status": "candidate"
@@ -36094,6 +36158,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "此前涨幅较大": {
+  "type": "product",
+  "status": "candidate"
+ },
  "此前炒作生肖": {
   "type": "product",
   "status": "candidate"
@@ -36864,6 +36932,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "汽车座椅骨架": {
+  "type": "product",
+  "status": "candidate"
  },
  "汽车拆解": {
   "type": "product",
@@ -37655,6 +37727,10 @@
   "status": "candidate"
  },
  "海外业务增长": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "海外业务放量": {
   "type": "product",
   "status": "candidate"
  },
@@ -39361,6 +39437,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "牛栏山白酒": {
+  "type": "product",
+  "status": "candidate"
+ },
  "牛磺酸": {
   "type": "product",
   "status": "candidate"
@@ -39741,6 +39821,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "猪肉全产业链": {
+  "type": "product",
+  "status": "candidate"
+ },
  "猪肉食品": {
   "type": "product",
   "status": "candidate",
@@ -40091,6 +40175,10 @@
   "status": "candidate"
  },
  "珠海晶瓷": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "珠海航展": {
   "type": "product",
   "status": "candidate"
  },
@@ -41342,6 +41430,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "白酒贴牌新规": {
+  "type": "product",
+  "status": "candidate"
  },
  "白银冶炼": {
   "type": "product",
@@ -42746,6 +42838,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "算力设备供应": {
+  "type": "product",
+  "status": "candidate"
+ },
  "算力调度": {
   "type": "product",
   "status": "candidate"
@@ -42807,6 +42903,10 @@
   "status": "candidate"
  },
  "管网": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "管网建设": {
   "type": "product",
   "status": "candidate"
  },
@@ -44279,6 +44379,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "腾讯第一大客户": {
+  "type": "product",
+  "status": "candidate"
+ },
  "膜分离": {
   "type": "product",
   "status": "candidate"
@@ -45374,6 +45478,10 @@
   "status": "candidate"
  },
  "诉讼和解": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "诉讼执行和解": {
   "type": "product",
   "status": "candidate"
  },
@@ -47172,6 +47280,10 @@
   "status": "candidate"
  },
  "金融安全": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "金融支付安全": {
   "type": "product",
   "status": "candidate"
  },
