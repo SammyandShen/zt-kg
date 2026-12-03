@@ -17164,6 +17164,10 @@
   "status": "retired",
   "llm": "claude-sonnet-5"
  },
+ "本源量子投资": {
+  "type": "event",
+  "status": "candidate"
+ },
  "机器人参股": {
   "type": "event",
   "status": "retired",
@@ -19478,6 +19482,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "AI人才基地": {
+  "type": "product",
+  "status": "candidate"
+ },
  "AI企业50强": {
   "type": "product",
   "status": "candidate"
@@ -19618,6 +19626,10 @@
   "status": "candidate"
  },
  "AI学习机": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "AI安全网关": {
   "type": "product",
   "status": "candidate"
  },
@@ -19801,6 +19813,10 @@
   "llm": "claude-sonnet-5"
  },
  "AI智能报关": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "AI智能支付": {
   "type": "product",
   "status": "candidate"
  },
@@ -20172,6 +20188,10 @@
   "status": "candidate"
  },
  "AI训练数据": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "AI财政": {
   "type": "product",
   "status": "candidate"
  },
@@ -22195,6 +22215,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "TMA": {
+  "type": "product",
+  "status": "candidate"
+ },
  "TMP产品": {
   "type": "product",
   "status": "candidate"
@@ -22842,11 +22866,23 @@
   "type": "product",
   "status": "candidate"
  },
+ "中国特化集团": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "中国特种化工集团": {
+  "type": "product",
+  "status": "candidate"
+ },
  "中国电子云": {
   "type": "product",
   "status": "candidate"
  },
  "中国移动协同": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "中国移动验证": {
   "type": "product",
   "status": "candidate"
  },
@@ -23152,6 +23188,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "乙烯塔交付": {
+  "type": "product",
+  "status": "candidate"
  },
  "九价HPV疫苗": {
   "type": "product",
@@ -25890,6 +25930,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "农机自动驾驶": {
+  "type": "product",
+  "status": "candidate"
+ },
  "农机链": {
   "type": "product",
   "status": "candidate"
@@ -25903,6 +25947,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "农药中间体": {
+  "type": "product",
+  "status": "candidate"
  },
  "农药出口": {
   "type": "product",
@@ -26611,6 +26659,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "化学原料": {
+  "type": "product",
+  "status": "candidate"
  },
  "化学原料药": {
   "type": "product",
@@ -27472,6 +27524,10 @@
   "status": "candidate"
  },
  "卡纳琳": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "卫星互联网安全": {
   "type": "product",
   "status": "candidate"
  },
@@ -28601,6 +28657,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "国家标准试点": {
+  "type": "product",
+  "status": "candidate"
+ },
  "国家电投": {
   "type": "product",
   "status": "candidate"
@@ -28826,6 +28886,10 @@
   "llm": "claude-sonnet-5"
  },
  "型钢": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "城乡流通": {
   "type": "product",
   "status": "candidate"
  },
@@ -29060,6 +29124,10 @@
   "status": "candidate"
  },
  "境外金融服务": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "境外销售": {
   "type": "product",
   "status": "candidate"
  },
@@ -32114,6 +32182,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "抗量子芯片": {
+  "type": "product",
+  "status": "candidate"
+ },
  "折叠屏OCA": {
   "type": "product",
   "status": "candidate"
@@ -32705,6 +32777,10 @@
   "status": "candidate"
  },
  "数字身份": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "数字身份安全": {
   "type": "product",
   "status": "candidate"
  },
@@ -35782,6 +35858,10 @@
   "status": "candidate"
  },
  "核心景区": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "核氢储": {
   "type": "product",
   "status": "candidate"
  },
@@ -38919,6 +38999,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "烟草装备": {
+  "type": "product",
+  "status": "candidate"
+ },
  "烟草配套": {
   "type": "product",
   "status": "candidate"
@@ -40519,6 +40603,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "电力信息安全": {
+  "type": "product",
+  "status": "candidate"
+ },
  "电力光缆": {
   "type": "product",
   "status": "candidate",
@@ -41866,6 +41954,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "矿山总承包": {
+  "type": "product",
+  "status": "candidate"
+ },
  "矿山智驾": {
   "type": "product",
   "status": "candidate"
@@ -42051,6 +42143,10 @@
   "status": "candidate"
  },
  "硝酸甘油喷雾剂": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "硝酸铵": {
   "type": "product",
   "status": "candidate"
  },
@@ -42838,6 +42934,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "算力设备": {
+  "type": "product",
+  "status": "candidate"
+ },
  "算力设备供应": {
   "type": "product",
   "status": "candidate"
@@ -42992,6 +43092,10 @@
   "status": "candidate"
  },
  "粮食深加工": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "粮食烘干塔": {
   "type": "product",
   "status": "candidate"
  },
@@ -43379,6 +43483,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "纺织化学品": {
+  "type": "product",
+  "status": "candidate"
  },
  "纺织印染": {
   "type": "product",
@@ -47115,6 +47223,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "重载无人机": {
+  "type": "product",
+  "status": "candidate"
+ },
  "重金属治理": {
   "type": "product",
   "status": "candidate"
@@ -47124,6 +47236,22 @@
   "status": "candidate"
  },
  "量价齐升": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "量子加密技术": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "量子密码": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "量子密码迁移": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "量子数据专线": {
   "type": "product",
   "status": "candidate"
  },
@@ -49623,6 +49751,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "食品添加剂": {
+  "type": "product",
+  "status": "candidate"
+ },
  "食品配料": {
   "type": "product",
   "status": "candidate"
@@ -51358,6 +51490,10 @@
   "status": "candidate"
  },
  "个性化教育": {
+  "type": "theme",
+  "status": "candidate"
+ },
+ "中国特化集团概念": {
   "type": "theme",
   "status": "candidate"
  },
