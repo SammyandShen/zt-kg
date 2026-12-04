@@ -10252,6 +10252,10 @@
   "type": "catalyst",
   "status": "candidate"
  },
+ "亏损业务出表": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "亏损减少": {
   "type": "catalyst",
   "status": "candidate",
@@ -18762,6 +18766,10 @@
   "type": "event",
   "status": "retired"
  },
+ "长鑫科技投资": {
+  "type": "event",
+  "status": "candidate"
+ },
  "长飞合作": {
   "type": "event",
   "status": "retired"
@@ -24841,6 +24849,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "光模块AFE": {
+  "type": "product",
+  "status": "candidate"
+ },
  "光模块AOI": {
   "type": "product",
   "status": "candidate"
@@ -28085,6 +28097,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "后量子密码": {
+  "type": "product",
+  "status": "candidate"
+ },
  "向量数据库": {
   "type": "product",
   "status": "candidate"
@@ -28697,6 +28713,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "国防视频指挥": {
+  "type": "product",
+  "status": "candidate"
  },
  "国际化": {
   "type": "product",
@@ -37619,6 +37639,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "洗衣机新品": {
+  "type": "product",
+  "status": "candidate"
+ },
  "洗衣机离合器": {
   "type": "product",
   "status": "candidate"
@@ -39777,6 +39801,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "特种集成电路": {
+  "type": "product",
+  "status": "candidate"
+ },
  "特种饲料": {
   "type": "product",
   "status": "candidate",
@@ -41725,6 +41753,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "省外增长": {
+  "type": "product",
+  "status": "candidate"
+ },
  "省际游轮": {
   "type": "product",
   "status": "candidate"
@@ -43342,6 +43374,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "紧固件": {
+  "type": "product",
+  "status": "candidate"
+ },
  "紫杉醇": {
   "type": "product",
   "status": "candidate"
@@ -44460,6 +44496,10 @@
   "status": "candidate"
  },
  "脱敏治疗": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "脱敏药增长": {
   "type": "product",
   "status": "candidate"
  },
@@ -47240,6 +47280,10 @@
   "status": "candidate"
  },
  "量子加密技术": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "量子安全": {
   "type": "product",
   "status": "candidate"
  },
