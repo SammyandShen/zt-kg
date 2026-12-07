@@ -13199,6 +13199,10 @@
   "status": "retired",
   "llm": "claude-sonnet-5"
  },
+ "3.55亿股权转让": {
+  "type": "event",
+  "status": "candidate"
+ },
  "30.29亿业绩补偿款": {
   "type": "event",
   "status": "retired",
@@ -14094,6 +14098,10 @@
  "出售澳洲安保": {
   "type": "event",
   "status": "retired"
+ },
+ "出售绿安生物": {
+  "type": "event",
+  "status": "candidate"
  },
  "出售股权": {
   "type": "event",
@@ -16646,6 +16654,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "收购上海科哲": {
+  "type": "event",
+  "status": "candidate"
+ },
  "收购中科西光": {
   "type": "event",
   "status": "retired",
@@ -19125,6 +19137,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "5.4亿数据中心协议": {
+  "type": "product",
+  "status": "candidate"
+ },
  "5.5G": {
   "type": "product",
   "status": "candidate"
@@ -19182,6 +19198,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "5G网络优化": {
+  "type": "product",
+  "status": "candidate"
  },
  "5G通信": {
   "type": "product",
@@ -20216,6 +20236,10 @@
   "status": "candidate"
  },
  "AI赋能": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "AI辅助调香": {
   "type": "product",
   "status": "candidate"
  },
@@ -23100,6 +23124,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "中高档黄酒": {
+  "type": "product",
+  "status": "candidate"
+ },
  "中高端增长": {
   "type": "product",
   "status": "candidate"
@@ -23470,6 +23498,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "产业基金备案": {
+  "type": "product",
+  "status": "candidate"
+ },
  "产业整合": {
   "type": "product",
   "status": "candidate"
@@ -23600,6 +23632,10 @@
   "status": "candidate"
  },
  "人形机器人关节组件": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "人形机器人实验系统": {
   "type": "product",
   "status": "candidate"
  },
@@ -27711,6 +27747,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "卷烟纸出口": {
+  "type": "product",
+  "status": "candidate"
+ },
  "压力传感器": {
   "type": "product",
   "status": "candidate",
@@ -28914,6 +28954,10 @@
   "status": "candidate"
  },
  "城市发展": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "城市地下管网": {
   "type": "product",
   "status": "candidate"
  },
@@ -30440,6 +30484,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "对乙酰氨基酚布洛芬片": {
+  "type": "product",
+  "status": "candidate"
+ },
  "对位芳纶聚合反应器": {
   "type": "product",
   "status": "candidate"
@@ -31372,6 +31420,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "康复训练": {
+  "type": "product",
+  "status": "candidate"
+ },
  "康复连锁": {
   "type": "product",
   "status": "candidate"
@@ -32012,6 +32064,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "手工小笼包": {
+  "type": "product",
+  "status": "candidate"
+ },
  "手术机器人": {
   "type": "product",
   "status": "candidate",
@@ -32312,6 +32368,10 @@
   "status": "candidate"
  },
  "拟设子公司": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "拟设香港子公司": {
   "type": "product",
   "status": "candidate"
  },
@@ -33275,6 +33335,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "新型烟草用纸": {
+  "type": "product",
+  "status": "candidate"
  },
  "新型电力系统": {
   "type": "product",
@@ -38165,6 +38229,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "消费物联网": {
+  "type": "product",
+  "status": "candidate"
+ },
  "消费电子ODM": {
   "type": "product",
   "status": "candidate",
@@ -39437,6 +39505,10 @@
   "status": "candidate"
  },
  "燃气": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "燃气主业聚焦": {
   "type": "product",
   "status": "candidate"
  },
@@ -41799,6 +41871,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "睡眠仪": {
+  "type": "product",
+  "status": "candidate"
+ },
  "矢量网络分析仪": {
   "type": "product",
   "status": "candidate"
@@ -41927,6 +42003,10 @@
   "status": "candidate"
  },
  "石灰石开采": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "石膏板": {
   "type": "product",
   "status": "candidate"
  },
@@ -44479,6 +44559,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "脑电大模型": {
+  "type": "product",
+  "status": "candidate"
+ },
  "脑电监护": {
   "type": "product",
   "status": "candidate"
@@ -45285,6 +45369,10 @@
   "status": "candidate"
  },
  "蒸压加气混凝土装备": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "蒸压加气装备": {
   "type": "product",
   "status": "candidate"
  },
@@ -47091,6 +47179,10 @@
   "status": "candidate"
  },
  "酶制剂": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "酿酒": {
   "type": "product",
   "status": "candidate"
  },
@@ -49934,6 +50026,10 @@
   "status": "candidate"
  },
  "香港设子公司": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "香精": {
   "type": "product",
   "status": "candidate"
  },
