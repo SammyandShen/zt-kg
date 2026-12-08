@@ -11012,6 +11012,10 @@
   "type": "catalyst",
   "status": "candidate"
  },
+ "可转债注册获批": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "可转债赎回": {
   "type": "catalyst",
   "status": "candidate",
@@ -12899,6 +12903,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "铀矿产能": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "铁矿资产置入": {
   "type": "catalyst",
@@ -15240,6 +15248,10 @@
   "status": "retired",
   "llm": "claude-sonnet-5"
  },
+ "封装散热资产收购": {
+  "type": "event",
+  "status": "candidate"
+ },
  "尊界200万新车": {
   "type": "event",
   "status": "retired",
@@ -15875,6 +15887,10 @@
   "type": "event",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "拟收购中复碳芯": {
+  "type": "event",
+  "status": "candidate"
  },
  "拟收购中复碳芯股权": {
   "type": "event",
@@ -19474,6 +19490,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "AIoT产品": {
+  "type": "product",
+  "status": "candidate"
+ },
  "AIoT量产": {
   "type": "product",
   "status": "candidate"
@@ -19495,6 +19515,10 @@
   "status": "candidate"
  },
  "AI云电脑": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "AI互动影游": {
   "type": "product",
   "status": "candidate"
  },
@@ -23618,6 +23642,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "人工骨修复": {
+  "type": "product",
+  "status": "candidate"
+ },
  "人形机器人MCU": {
   "type": "product",
   "status": "candidate"
@@ -23762,6 +23790,10 @@
   "llm": "claude-sonnet-5"
  },
  "企业信息服务": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "企业级SSD送样": {
   "type": "product",
   "status": "candidate"
  },
@@ -28029,6 +28061,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "口腔种植体": {
+  "type": "product",
+  "status": "candidate"
+ },
  "古方养生": {
   "type": "product",
   "status": "candidate"
@@ -28142,6 +28178,10 @@
   "status": "candidate"
  },
  "向量数据库": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "吡啶碱": {
   "type": "product",
   "status": "candidate"
  },
@@ -28278,6 +28318,10 @@
   "status": "candidate"
  },
  "哌嗪衍生物": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "哥伦比亚注册证": {
   "type": "product",
   "status": "candidate"
  },
@@ -28865,6 +28909,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "地产政策": {
+  "type": "product",
+  "status": "candidate"
  },
  "地产链回暖": {
   "type": "product",
@@ -29688,6 +29736,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "天然铀": {
+  "type": "product",
+  "status": "candidate"
+ },
  "天猫国际": {
   "type": "product",
   "status": "candidate"
@@ -29931,6 +29983,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "存储主控": {
+  "type": "product",
+  "status": "candidate"
  },
  "存储互连": {
   "type": "product",
@@ -30220,6 +30276,10 @@
   "status": "candidate"
  },
  "实控人涉及黄金开采": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "实控人解除留置": {
   "type": "product",
   "status": "candidate"
  },
@@ -32932,6 +32992,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "数据中心服务": {
+  "type": "product",
+  "status": "candidate"
+ },
  "数据中心温控": {
   "type": "product",
   "status": "candidate"
@@ -33471,6 +33535,10 @@
   "llm": "claude-sonnet-5"
  },
  "新能源三电嵌件": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "新能源产品": {
   "type": "product",
   "status": "candidate"
  },
@@ -34444,6 +34512,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "智元": {
+  "type": "product",
+  "status": "candidate"
+ },
  "智慧专网": {
   "type": "product",
   "status": "candidate"
@@ -34704,6 +34776,10 @@
   "status": "candidate"
  },
  "智算云服务": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "智算交换机": {
   "type": "product",
   "status": "candidate"
  },
@@ -35949,6 +36025,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "核氢储装备": {
+  "type": "product",
+  "status": "candidate"
+ },
  "核氢光储": {
   "type": "product",
   "status": "candidate"
@@ -36044,6 +36124,10 @@
   "status": "candidate"
  },
  "核电风电": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "核级海绵锆": {
   "type": "product",
   "status": "candidate"
  },
@@ -37488,6 +37572,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "油气钻采装备": {
+  "type": "product",
+  "status": "candidate"
+ },
  "油气钻采设备": {
   "type": "product",
   "status": "candidate"
@@ -37640,6 +37728,10 @@
   "status": "candidate"
  },
  "泵": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "泵业增资": {
   "type": "product",
   "status": "candidate"
  },
@@ -38326,6 +38418,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "液体火箭发动机": {
+  "type": "product",
+  "status": "candidate"
+ },
  "液冷CDU": {
   "type": "product",
   "status": "candidate"
@@ -38564,6 +38660,10 @@
   "status": "candidate"
  },
  "深铁支持": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "混凝土": {
   "type": "product",
   "status": "candidate"
  },
@@ -41004,6 +41104,10 @@
   "status": "candidate"
  },
  "电子级氧化铁": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "电子级氧氯化铪": {
   "type": "product",
   "status": "candidate"
  },
@@ -44823,6 +44927,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "航天配套": {
+  "type": "product",
+  "status": "candidate"
+ },
  "航天铌合金": {
   "type": "product",
   "status": "candidate"
@@ -44894,6 +45002,10 @@
   "status": "candidate"
  },
  "航空航天": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "航空航天材料": {
   "type": "product",
   "status": "candidate"
  },
@@ -45771,6 +45883,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "调查结果进展关注": {
+  "type": "product",
+  "status": "candidate"
+ },
  "谐波减速机": {
   "type": "product",
   "status": "retired"
@@ -46367,6 +46483,10 @@
   "llm": "claude-sonnet-5"
  },
  "车规产品": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "车规半导体": {
   "type": "product",
   "status": "candidate"
  },
@@ -47274,6 +47394,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "重庆基建": {
+  "type": "product",
+  "status": "candidate"
+ },
  "重整优势": {
   "type": "product",
   "status": "candidate"
@@ -47388,6 +47512,10 @@
   "status": "candidate"
  },
  "量子数据专线": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "量子测算": {
   "type": "product",
   "status": "candidate"
  },
@@ -47599,6 +47727,10 @@
   "status": "candidate"
  },
  "金钢瓷餐具": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "金铜矿探矿权": {
   "type": "product",
   "status": "candidate"
  },
