@@ -9170,6 +9170,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "跨境供应链": {
+  "type": "attribute",
+  "status": "candidate"
+ },
  "车企配套": {
   "type": "attribute",
   "status": "candidate",
@@ -10184,6 +10188,10 @@
   "status": "candidate"
  },
  "中标空冷": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
+ "中标青岛港": {
   "type": "catalyst",
   "status": "candidate"
  },
@@ -23235,6 +23243,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "乐山机场通航": {
+  "type": "product",
+  "status": "candidate"
+ },
  "乘用车座椅": {
   "type": "product",
   "status": "candidate",
@@ -26058,6 +26070,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "冬游西藏": {
+  "type": "product",
+  "status": "candidate"
+ },
  "冬虫夏草": {
   "type": "product",
   "status": "candidate",
@@ -26799,6 +26815,10 @@
   "status": "candidate"
  },
  "化肥尿素": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "化肥贸易": {
   "type": "product",
   "status": "candidate"
  },
@@ -28033,6 +28053,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "变电站图模贯通": {
+  "type": "product",
+  "status": "candidate"
+ },
  "变频器": {
   "type": "product",
   "status": "candidate"
@@ -28162,6 +28186,10 @@
   "status": "candidate"
  },
  "同业竞争承诺": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "同业竞争承诺延期": {
   "type": "product",
   "status": "candidate"
  },
@@ -30517,6 +30545,10 @@
   "status": "candidate"
  },
  "密码安全": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "密码算法升级": {
   "type": "product",
   "status": "candidate"
  },
@@ -38247,6 +38279,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "海洋工程照明": {
+  "type": "product",
+  "status": "candidate"
+ },
  "海洋工程装备": {
   "type": "product",
   "status": "candidate"
@@ -38798,6 +38834,10 @@
   "status": "candidate"
  },
  "温泉度假": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "港口": {
   "type": "product",
   "status": "candidate"
  },
@@ -39956,6 +39996,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "特种通信": {
+  "type": "product",
+  "status": "candidate"
+ },
  "特种钢丝绳": {
   "type": "product",
   "status": "candidate"
@@ -41100,6 +41144,10 @@
   "llm": "claude-sonnet-5"
  },
  "电子级材料": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "电子级正硅酸乙酯": {
   "type": "product",
   "status": "candidate"
  },
@@ -46441,6 +46489,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "身份认证": {
+  "type": "product",
+  "status": "candidate"
+ },
  "身联网": {
   "type": "product",
   "status": "candidate"
@@ -47523,6 +47575,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "量子通讯数据传输研究": {
+  "type": "product",
+  "status": "candidate"
  },
  "金价上涨": {
   "type": "product",
@@ -49476,6 +49532,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "集装箱资产": {
+  "type": "product",
+  "status": "candidate"
+ },
  "集装箱运输": {
   "type": "product",
   "status": "candidate"
@@ -50601,6 +50661,10 @@
   "status": "candidate"
  },
  "高端装备": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "高端装备智能制造园区": {
   "type": "product",
   "status": "candidate"
  },
