@@ -10525,6 +10525,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "再融资扩产": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "军工订单": {
   "type": "catalyst",
   "status": "candidate"
@@ -12187,6 +12191,10 @@
   "llm": "claude-sonnet-5"
  },
  "清洁能源改造": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
+ "港机订单": {
   "type": "catalyst",
   "status": "candidate"
  },
@@ -18224,6 +18232,10 @@
   "type": "event",
   "status": "retired"
  },
+ "胖东来合作": {
+  "type": "event",
+  "status": "candidate"
+ },
  "脑机接口（已澄清）": {
   "type": "event",
   "status": "retired"
@@ -23176,6 +23188,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "中高端黄酒": {
+  "type": "product",
+  "status": "candidate"
+ },
  "临床试验启动": {
   "type": "product",
   "status": "candidate"
@@ -24840,6 +24856,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "光器件模块": {
+  "type": "product",
+  "status": "candidate"
  },
  "光器件耦合设备": {
   "type": "product",
@@ -28797,6 +28817,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "国有股份划转": {
+  "type": "product",
+  "status": "candidate"
+ },
  "国潮IP": {
   "type": "product",
   "status": "candidate"
@@ -29634,6 +29658,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "大庸古城": {
+  "type": "product",
+  "status": "candidate"
+ },
  "大排量摩托": {
   "type": "product",
   "status": "candidate",
@@ -29698,6 +29726,10 @@
   "status": "candidate"
  },
  "大飞机配套": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "天宇经纬": {
   "type": "product",
   "status": "candidate"
  },
@@ -29949,6 +29981,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "婴幼儿配方奶粉": {
+  "type": "product",
+  "status": "candidate"
  },
  "婴童": {
   "type": "product",
@@ -31480,6 +31516,10 @@
   "status": "candidate"
  },
  "康养": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "康养冬游": {
   "type": "product",
   "status": "candidate"
  },
@@ -33133,6 +33173,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "数据通信拓展": {
+  "type": "product",
+  "status": "candidate"
+ },
  "数据采集": {
   "type": "product",
   "status": "candidate"
@@ -33506,6 +33550,10 @@
   "status": "candidate"
  },
  "新疆探矿权": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "新疆文旅": {
   "type": "product",
   "status": "candidate"
  },
@@ -36145,6 +36193,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "核电耐材": {
+  "type": "product",
+  "status": "candidate"
  },
  "核电铸件": {
   "type": "product",
@@ -43973,6 +44025,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "综艺": {
+  "type": "product",
+  "status": "candidate"
+ },
  "绿建": {
   "type": "product",
   "status": "candidate"
@@ -46329,6 +46385,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "超薄PCB纤维板": {
+  "type": "product",
+  "status": "candidate"
+ },
  "超薄光伏玻璃": {
   "type": "product",
   "status": "candidate",
@@ -47345,6 +47405,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "酱油": {
+  "type": "product",
+  "status": "candidate"
  },
  "酱油新品": {
   "type": "product",
@@ -49210,6 +49274,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "闲置资产处置": {
+  "type": "product",
+  "status": "candidate"
+ },
  "阀用特种塑料": {
   "type": "product",
   "status": "candidate",
@@ -50703,6 +50771,10 @@
   "status": "candidate"
  },
  "高端黄酒": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "高等教育": {
   "type": "product",
   "status": "candidate"
  },
