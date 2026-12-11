@@ -10992,6 +10992,10 @@
   "type": "catalyst",
   "status": "candidate"
  },
+ "可转债上会": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "可转债募投": {
   "type": "catalyst",
   "status": "candidate"
@@ -12255,6 +12259,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "环卫装备中标": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "环氧树脂投产": {
   "type": "catalyst",
@@ -16415,6 +16423,10 @@
   "status": "retired",
   "llm": "claude-sonnet-5"
  },
+ "拟收购钰泰半导体": {
+  "type": "event",
+  "status": "candidate"
+ },
  "拟收购铅银矿": {
   "type": "event",
   "status": "retired",
@@ -18962,6 +18974,10 @@
   "type": "event",
   "status": "retired"
  },
+ "青啤入主": {
+  "type": "event",
+  "status": "candidate"
+ },
  "青啤拟入主": {
   "type": "event",
   "status": "candidate",
@@ -20762,6 +20778,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "DeepSeek拟IPO": {
+  "type": "product",
+  "status": "candidate"
+ },
  "DrMOS": {
   "type": "product",
   "status": "candidate"
@@ -20974,6 +20994,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "HNB国标": {
+  "type": "product",
+  "status": "candidate"
  },
  "HPPO技术": {
   "type": "product",
@@ -24239,6 +24263,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "健康养老": {
+  "type": "product",
+  "status": "candidate"
+ },
  "健康医疗": {
   "type": "product",
   "status": "candidate"
@@ -26125,6 +26153,10 @@
   "status": "candidate"
  },
  "冰雪装备": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "冰雪运动": {
   "type": "product",
   "status": "candidate"
  },
@@ -28164,6 +28196,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "司法拍卖落地": {
+  "type": "product",
+  "status": "candidate"
+ },
  "司美格鲁肽": {
   "type": "product",
   "status": "candidate",
@@ -28574,6 +28610,10 @@
   "status": "candidate"
  },
  "啤酒高端化": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "啤酒麦芽": {
   "type": "product",
   "status": "candidate"
  },
@@ -35889,6 +35929,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "杭钢云算力": {
+  "type": "product",
+  "status": "candidate"
+ },
  "板块反弹": {
   "type": "product",
   "status": "candidate"
@@ -37508,6 +37552,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "沙县小吃": {
+  "type": "product",
+  "status": "candidate"
+ },
  "沙特基地": {
   "type": "product",
   "status": "candidate"
@@ -37913,6 +37961,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "活畜销售": {
+  "type": "product",
+  "status": "candidate"
  },
  "活畜销售增长": {
   "type": "product",
@@ -40087,6 +40139,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "特种麦芽": {
+  "type": "product",
+  "status": "candidate"
+ },
  "特色中间体": {
   "type": "product",
   "status": "candidate",
@@ -40621,6 +40677,10 @@
   "status": "candidate"
  },
  "瓷绝缘子": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "甘肃": {
   "type": "product",
   "status": "candidate"
  },
@@ -43030,6 +43090,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "空间数智化": {
+  "type": "product",
+  "status": "candidate"
+ },
  "空间计算": {
   "type": "product",
   "status": "candidate"
@@ -43384,6 +43448,10 @@
   "status": "candidate"
  },
  "粮仓机器人": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "粮油": {
   "type": "product",
   "status": "candidate"
  },
@@ -43777,6 +43845,10 @@
   "status": "candidate"
  },
  "纸张化学品": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "纸浆模塑": {
   "type": "product",
   "status": "candidate"
  },
@@ -44486,6 +44558,10 @@
   "status": "candidate"
  },
  "肉牛全产业链": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "肉牛育种": {
   "type": "product",
   "status": "candidate"
  },
@@ -46311,6 +46387,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "超擎数智": {
+  "type": "product",
+  "status": "candidate"
  },
  "超材料": {
   "type": "product",
@@ -49206,6 +49286,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "长护险": {
+  "type": "product",
+  "status": "candidate"
+ },
  "长江1000A": {
   "type": "product",
   "status": "candidate"
@@ -49777,6 +49861,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "非遗文旅": {
+  "type": "product",
+  "status": "candidate"
+ },
  "非遗麻花": {
   "type": "product",
   "status": "candidate"
@@ -50339,6 +50427,10 @@
   "status": "candidate"
  },
  "驾驶辅助": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "骑形网络": {
   "type": "product",
   "status": "candidate"
  },
@@ -52059,6 +52151,10 @@
   "type": "theme",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "信托概念": {
+  "type": "theme",
+  "status": "candidate"
  },
  "储能概念": {
   "type": "theme",
