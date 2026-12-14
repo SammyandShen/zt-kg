@@ -12008,6 +12008,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "明新转债": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "昨日复牌": {
   "type": "catalyst",
   "status": "retired"
@@ -12620,6 +12624,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "解禁抛压消除": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "解禁落地": {
   "type": "catalyst",
@@ -16649,6 +16657,10 @@
   "type": "event",
   "status": "retired"
  },
+ "控股股东股份转让": {
+  "type": "event",
+  "status": "candidate"
+ },
  "推出“股票通”": {
   "type": "event",
   "status": "retired",
@@ -16761,6 +16773,10 @@
  "收购北京版信通": {
   "type": "event",
   "status": "retired"
+ },
+ "收购升达康": {
+  "type": "event",
+  "status": "candidate"
  },
  "收购半导体": {
   "type": "event",
@@ -20774,6 +20790,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "DVA产业化": {
+  "type": "product",
+  "status": "candidate"
+ },
  "DVA路测": {
   "type": "product",
   "status": "candidate"
@@ -24114,6 +24134,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "供港配额": {
+  "type": "product",
+  "status": "candidate"
+ },
  "供热": {
   "type": "product",
   "status": "candidate",
@@ -25531,6 +25555,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "公司债融资": {
+  "type": "product",
+  "status": "candidate"
  },
  "公布半年报": {
   "type": "product",
@@ -27573,6 +27601,10 @@
   "status": "candidate"
  },
  "华为光模块": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "华为客户": {
   "type": "product",
   "status": "candidate"
  },
@@ -35706,6 +35738,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "机器人柔性材料": {
+  "type": "product",
+  "status": "candidate"
+ },
  "机器人模组": {
   "type": "product",
   "status": "candidate",
@@ -38283,6 +38319,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "海外补贴": {
+  "type": "product",
+  "status": "candidate"
+ },
  "海外认证": {
   "type": "product",
   "status": "candidate"
@@ -38784,6 +38824,10 @@
   "status": "candidate"
  },
  "深矿建井": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "深证成指调入": {
   "type": "product",
   "status": "candidate"
  },
@@ -43681,6 +43725,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "精锻齿轮": {
+  "type": "product",
+  "status": "candidate"
  },
  "精麻药品": {
   "type": "product",
@@ -50536,6 +50584,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "高多层板": {
+  "type": "product",
+  "status": "candidate"
+ },
  "高多层板HDI": {
   "type": "product",
   "status": "candidate"
@@ -50883,6 +50935,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "高精度磨床": {
+  "type": "product",
+  "status": "candidate"
  },
  "高纯PFA": {
   "type": "product",
