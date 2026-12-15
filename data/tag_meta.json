@@ -8980,6 +8980,10 @@
   "type": "attribute",
   "status": "candidate"
  },
+ "电机铁芯龙头": {
+  "type": "attribute",
+  "status": "candidate"
+ },
  "电驱龙头": {
   "type": "attribute",
   "status": "candidate",
@@ -10423,6 +10427,10 @@
   "llm": "claude-sonnet-5"
  },
  "储能订单": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
+ "先进测试产能": {
   "type": "catalyst",
   "status": "candidate"
  },
@@ -14138,6 +14146,10 @@
  "出售澳洲安保": {
   "type": "event",
   "status": "retired"
+ },
+ "出售环保资产": {
+  "type": "event",
+  "status": "candidate"
  },
  "出售绿安生物": {
   "type": "event",
@@ -23956,6 +23968,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "伺服电机铁芯": {
+  "type": "product",
+  "status": "candidate"
+ },
  "伺服系统": {
   "type": "product",
   "status": "candidate",
@@ -24782,6 +24798,10 @@
   "status": "candidate"
  },
  "光伏防水": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "光伏项目": {
   "type": "product",
   "status": "candidate"
  },
@@ -38931,6 +38951,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "清洁能源重组": {
+  "type": "product",
+  "status": "candidate"
+ },
  "清洗设备": {
   "type": "product",
   "status": "candidate"
@@ -39954,6 +39978,10 @@
   "status": "candidate"
  },
  "物理AI仿真": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "物理AI品牌": {
   "type": "product",
   "status": "candidate"
  },
@@ -43130,6 +43158,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "空调销售": {
+  "type": "product",
+  "status": "candidate"
+ },
  "空调风叶": {
   "type": "product",
   "status": "candidate"
@@ -45697,6 +45729,14 @@
   "status": "candidate"
  },
  "董事会换届": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "董事会改组": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "董事变动": {
   "type": "product",
   "status": "candidate"
  },
@@ -49406,6 +49446,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "问界": {
+  "type": "product",
+  "status": "candidate"
+ },
  "闲置资产处置": {
   "type": "product",
   "status": "candidate"
@@ -49969,6 +50013,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "页岩气并购": {
+  "type": "product",
+  "status": "candidate"
  },
  "页岩油": {
   "type": "product",
@@ -50756,6 +50804,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "高端存储布局": {
+  "type": "product",
+  "status": "candidate"
  },
  "高端家居": {
   "type": "product",
@@ -52700,6 +52752,10 @@
   "llm": "claude-sonnet-5"
  },
  "大气治理出海": {
+  "type": "theme",
+  "status": "candidate"
+ },
+ "天然气概念": {
   "type": "theme",
   "status": "candidate"
  },
