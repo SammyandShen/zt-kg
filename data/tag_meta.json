@@ -12760,6 +12760,10 @@
   "type": "catalyst",
   "status": "candidate"
  },
+ "超融合中标": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "超跌修复": {
   "type": "catalyst",
   "status": "candidate",
@@ -14235,6 +14239,10 @@
   "type": "event",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "募投项目终止": {
+  "type": "event",
+  "status": "candidate"
  },
  "北京数据集团入主": {
   "type": "event",
@@ -16723,6 +16731,10 @@
   "llm": "claude-sonnet-5"
  },
  "收购上海科哲": {
+  "type": "event",
+  "status": "candidate"
+ },
+ "收购中复碳芯": {
   "type": "event",
   "status": "candidate"
  },
@@ -23090,6 +23102,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "中电科": {
+  "type": "product",
+  "status": "candidate"
+ },
  "中石协交流": {
   "type": "product",
   "status": "candidate"
@@ -28803,6 +28819,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "固废资源化": {
+  "type": "product",
+  "status": "candidate"
+ },
  "固态LiFSI": {
   "type": "product",
   "status": "candidate",
@@ -30102,6 +30122,10 @@
   "status": "candidate"
  },
  "媒体经营": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "子公司完成清算注销": {
   "type": "product",
   "status": "candidate"
  },
@@ -32773,6 +32797,10 @@
   "status": "candidate"
  },
  "摩尔线程": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "摩托车": {
   "type": "product",
   "status": "candidate"
  },
@@ -38476,6 +38504,10 @@
   "status": "candidate"
  },
  "海缆": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "海缆业务": {
   "type": "product",
   "status": "candidate"
  },
@@ -47188,6 +47220,10 @@
   "status": "candidate"
  },
  "运维服务": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "运营商AI": {
   "type": "product",
   "status": "candidate"
  },
