@@ -14645,6 +14645,10 @@
   "type": "event",
   "status": "candidate"
  },
+ "参股考拉悠然（JEPA概念）": {
+  "type": "event",
+  "status": "candidate"
+ },
  "参股联讯仪器": {
   "type": "event",
   "status": "retired",
@@ -15617,6 +15621,10 @@
   "type": "event",
   "status": "retired"
  },
+ "投资墨现科技": {
+  "type": "event",
+  "status": "candidate"
+ },
  "投资并购": {
   "type": "event",
   "status": "retired"
@@ -16450,6 +16458,10 @@
   "type": "event",
   "status": "retired",
   "llm": "claude-sonnet-5"
+ },
+ "拟收购鑫诠脑": {
+  "type": "event",
+  "status": "candidate"
  },
  "拟收购钰泰半导体": {
   "type": "event",
@@ -18284,6 +18296,10 @@
   "type": "event",
   "status": "retired"
  },
+ "股权收购完成": {
+  "type": "event",
+  "status": "candidate"
+ },
  "胖东来合作": {
   "type": "event",
   "status": "candidate"
@@ -19729,6 +19745,10 @@
   "status": "candidate"
  },
  "AI基金": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "AI基金备案": {
   "type": "product",
   "status": "candidate"
  },
@@ -21256,6 +21276,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "JEPA": {
+  "type": "product",
+  "status": "candidate"
  },
  "JH389": {
   "type": "product",
@@ -23042,6 +23066,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "中广核旗下": {
+  "type": "product",
+  "status": "candidate"
+ },
  "中式面点": {
   "type": "product",
   "status": "candidate"
@@ -24205,6 +24233,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "促消费政策": {
+  "type": "product",
+  "status": "candidate"
+ },
  "俄乌重建": {
   "type": "product",
   "status": "candidate"
@@ -24706,6 +24738,10 @@
   "status": "candidate"
  },
  "光伏照明": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "光伏玻璃关停": {
   "type": "product",
   "status": "candidate"
  },
@@ -30451,6 +30487,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "实控人俞浩（追觅）": {
+  "type": "product",
+  "status": "candidate"
+ },
  "实控人回归": {
   "type": "product",
   "status": "candidate"
@@ -33057,6 +33097,10 @@
   "status": "candidate"
  },
  "数字文化体验": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "数字新基建": {
   "type": "product",
   "status": "candidate"
  },
@@ -40106,6 +40150,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "特种柔性电路": {
+  "type": "product",
+  "status": "candidate"
+ },
  "特种气体": {
   "type": "product",
   "status": "candidate"
@@ -40371,6 +40419,10 @@
   "llm": "claude-sonnet-5"
  },
  "猪饲料": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "猫三联疫苗": {
   "type": "product",
   "status": "candidate"
  },
@@ -43413,6 +43465,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "算力网": {
+  "type": "product",
+  "status": "candidate"
+ },
  "算力芯片": {
   "type": "product",
   "status": "candidate",
@@ -44717,6 +44773,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "股东大会": {
+  "type": "product",
+  "status": "candidate"
+ },
  "股东户数下降": {
   "type": "product",
   "status": "candidate"
@@ -45486,6 +45546,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "芯片原子钟": {
+  "type": "product",
+  "status": "candidate"
  },
  "芯片定制": {
   "type": "product",
@@ -46271,6 +46335,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "质子治疗": {
+  "type": "product",
+  "status": "candidate"
+ },
  "质谱仪": {
   "type": "product",
   "status": "candidate",
@@ -46457,6 +46525,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "超卖反弹": {
+  "type": "product",
+  "status": "candidate"
+ },
  "超声无损检测": {
   "type": "product",
   "status": "candidate"
@@ -46476,6 +46548,10 @@
   "llm": "claude-sonnet-5"
  },
  "超声波燃气表": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "超声设备": {
   "type": "product",
   "status": "candidate"
  },
@@ -49958,6 +50034,10 @@
   "status": "candidate"
  },
  "非洲物流": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "非洲猪瘟疫苗": {
   "type": "product",
   "status": "candidate"
  },
