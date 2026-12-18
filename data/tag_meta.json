@@ -8518,6 +8518,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "国资无偿划转": {
+  "type": "attribute",
+  "status": "candidate"
+ },
  "国资赋能": {
   "type": "attribute",
   "status": "candidate",
@@ -12715,6 +12719,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "资产回购": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "资产处置收益": {
   "type": "catalyst",
@@ -17809,6 +17817,10 @@
   "status": "retired",
   "llm": "claude-sonnet-5"
  },
+ "生态合作": {
+  "type": "event",
+  "status": "candidate"
+ },
  "电子特气项目启动": {
   "type": "event",
   "status": "retired",
@@ -19406,6 +19418,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "8英寸销售": {
+  "type": "product",
+  "status": "candidate"
+ },
  "A0车型": {
   "type": "product",
   "status": "candidate"
@@ -20564,6 +20580,10 @@
   "status": "candidate"
  },
  "BOPP电工膜": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "BPO": {
   "type": "product",
   "status": "candidate"
  },
@@ -26436,6 +26456,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "出口基地": {
+  "type": "product",
+  "status": "candidate"
+ },
  "出口增长": {
   "type": "product",
   "status": "candidate"
@@ -27559,6 +27583,10 @@
   "status": "candidate"
  },
  "半导体湿法设备": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "半导体激光器芯片": {
   "type": "product",
   "status": "candidate"
  },
@@ -32679,6 +32707,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "拟购宝丰光伏": {
+  "type": "product",
+  "status": "candidate"
+ },
  "拟资产重组": {
   "type": "product",
   "status": "candidate"
@@ -32779,6 +32811,10 @@
   "status": "candidate"
  },
  "控股股东解押": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "控股股东质押": {
   "type": "product",
   "status": "candidate"
  },
@@ -37265,6 +37301,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "永续债": {
+  "type": "product",
+  "status": "candidate"
+ },
  "永续债融资": {
   "type": "product",
   "status": "candidate"
@@ -38527,6 +38567,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "海洋文旅": {
+  "type": "product",
+  "status": "candidate"
+ },
  "海洋牧场": {
   "type": "product",
   "status": "candidate"
@@ -39163,6 +39207,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "湿法清洗": {
+  "type": "product",
+  "status": "candidate"
  },
  "湿法隔膜": {
   "type": "product",
@@ -47267,6 +47315,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "过滤材料": {
+  "type": "product",
+  "status": "candidate"
+ },
  "过滤部件": {
   "type": "product",
   "status": "candidate"
@@ -51379,6 +51431,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "鳗苗配额": {
+  "type": "product",
+  "status": "candidate"
+ },
  "鳗鱼": {
   "type": "product",
   "status": "candidate"
@@ -51404,6 +51460,10 @@
   "status": "candidate"
  },
  "鸿蒙技术": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "鸿蒙通行": {
   "type": "product",
   "status": "candidate"
  },
