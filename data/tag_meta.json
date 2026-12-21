@@ -10802,6 +10802,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "千万级中标": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "半导体在手订单": {
   "type": "catalyst",
   "status": "candidate"
@@ -14100,6 +14104,10 @@
   "type": "event",
   "status": "retired",
   "llm": "claude-sonnet-5"
+ },
+ "共同投资": {
+  "type": "event",
+  "status": "candidate"
  },
  "内部转让": {
   "type": "event",
@@ -19440,6 +19448,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "ADC CDMO": {
+  "type": "product",
+  "status": "candidate"
+ },
  "ADC/CDMO": {
   "type": "product",
   "status": "candidate"
@@ -20411,6 +20423,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "AI靶点蛋白": {
+  "type": "product",
+  "status": "candidate"
+ },
  "AI音乐": {
   "type": "product",
   "status": "candidate"
@@ -20513,6 +20529,10 @@
   "status": "candidate"
  },
  "ATM": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "Anthropic使用试剂": {
   "type": "product",
   "status": "candidate"
  },
@@ -22452,6 +22472,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "Token运营": {
+  "type": "product",
+  "status": "candidate"
+ },
  "T客户机器人": {
   "type": "product",
   "status": "candidate"
@@ -22811,6 +22835,10 @@
   "status": "candidate"
  },
  "上海出租车": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "上海出租车新政": {
   "type": "product",
   "status": "candidate"
  },
@@ -24148,6 +24176,10 @@
   "status": "candidate"
  },
  "佐餐卤制食品": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "体育IP": {
   "type": "product",
   "status": "candidate"
  },
@@ -26890,6 +26922,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "募投项目": {
+  "type": "product",
+  "status": "candidate"
+ },
  "包装": {
   "type": "product",
   "status": "candidate"
@@ -27004,6 +27040,10 @@
   "llm": "claude-sonnet-5"
  },
  "北京地产": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "北京奔驰": {
   "type": "product",
   "status": "candidate"
  },
@@ -32418,6 +32458,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "托管安全服务": {
+  "type": "product",
+  "status": "candidate"
+ },
  "执法船艇": {
   "type": "product",
   "status": "candidate"
@@ -33414,6 +33458,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "数智交通": {
+  "type": "product",
+  "status": "candidate"
+ },
  "数智化出版": {
   "type": "product",
   "status": "candidate"
@@ -34282,6 +34330,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "新鲜生活店": {
+  "type": "product",
+  "status": "candidate"
+ },
  "旅游": {
   "type": "product",
   "status": "candidate",
@@ -34367,6 +34419,10 @@
   "status": "candidate"
  },
  "无人机业务": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "无人机光学": {
   "type": "product",
   "status": "candidate"
  },
@@ -34608,6 +34664,10 @@
   "status": "candidate"
  },
  "旺旺": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "昂拉地韦": {
   "type": "product",
   "status": "candidate"
  },
@@ -35572,6 +35632,10 @@
   "status": "candidate"
  },
  "有线电视": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "有线网络": {
   "type": "product",
   "status": "candidate"
  },
@@ -37398,6 +37462,10 @@
   "status": "candidate"
  },
  "汽车内饰纤维": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "汽车冲压": {
   "type": "product",
   "status": "candidate"
  },
@@ -39562,6 +39630,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "热处理": {
+  "type": "product",
+  "status": "candidate"
+ },
  "热水服务": {
   "type": "product",
   "status": "candidate"
@@ -41454,6 +41526,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "电子级功能材料": {
+  "type": "product",
+  "status": "candidate"
+ },
  "电子级双氧水": {
   "type": "product",
   "status": "candidate",
@@ -43306,6 +43382,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "立案调查回应": {
+  "type": "product",
+  "status": "candidate"
+ },
  "章建平新进": {
   "type": "product",
   "status": "candidate"
@@ -44024,6 +44104,10 @@
   "llm": "claude-sonnet-5"
  },
  "纳入深证成指": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "纳米AI": {
   "type": "product",
   "status": "candidate"
  },
@@ -46951,6 +47035,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "车身域控制器": {
+  "type": "product",
+  "status": "candidate"
+ },
  "车身控制": {
   "type": "product",
   "status": "candidate"
@@ -47940,6 +48028,10 @@
   "status": "candidate"
  },
  "量价齐升": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "量子SIM": {
   "type": "product",
   "status": "candidate"
  },
@@ -48996,6 +49088,10 @@
   "llm": "claude-sonnet-5"
  },
  "银行AI": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "银行IT": {
   "type": "product",
   "status": "candidate"
  },
@@ -51468,6 +51564,10 @@
   "status": "candidate"
  },
  "鹿茸菇": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "麒麟软件": {
   "type": "product",
   "status": "candidate"
  },
