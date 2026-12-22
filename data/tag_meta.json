@@ -12214,6 +12214,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "深投控拟增持": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "清洁能源改造": {
   "type": "catalyst",
   "status": "candidate"
@@ -19426,6 +19430,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "8英寸硅片": {
+  "type": "product",
+  "status": "candidate"
+ },
  "8英寸销售": {
   "type": "product",
   "status": "candidate"
@@ -20503,6 +20511,10 @@
   "status": "candidate"
  },
  "AR/VR眼镜": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "AR/VR镜头": {
   "type": "product",
   "status": "candidate"
  },
@@ -34193,6 +34205,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "新能源车型配套": {
+  "type": "product",
+  "status": "candidate"
+ },
  "新能源车检测": {
   "type": "product",
   "status": "candidate"
@@ -35824,6 +35840,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "机器人关节模组壳体": {
+  "type": "product",
+  "status": "candidate"
+ },
  "机器人关节模组量产": {
   "type": "product",
   "status": "candidate",
@@ -35876,6 +35896,10 @@
   "status": "candidate"
  },
  "机器人巡检": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "机器人工作站": {
   "type": "product",
   "status": "candidate"
  },
@@ -36391,6 +36415,10 @@
   "llm": "claude-sonnet-5"
  },
  "核生化安全": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "核电主管道": {
   "type": "product",
   "status": "candidate"
  },
@@ -48356,6 +48384,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "钛酸锂电池": {
+  "type": "product",
+  "status": "candidate"
+ },
  "钠电": {
   "type": "product",
   "status": "candidate",
@@ -54759,5 +54791,20 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
+ },
+ "免税概念": {
+  "type": "theme",
+  "status": "candidate",
+  "radar": "2026-09-03·1源2日"
+ },
+ "酿酒概念": {
+  "type": "theme",
+  "status": "candidate",
+  "radar": "2026-09-04·1源2日"
+ },
+ "汽车一体化压铸": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-10-16·1源2日"
  }
 }
