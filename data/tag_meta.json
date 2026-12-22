@@ -52610,6 +52610,11 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "免税概念": {
+  "type": "theme",
+  "status": "candidate",
+  "radar": "2026-09-03·1源2日"
+ },
  "入境游": {
   "type": "theme",
   "status": "candidate"
@@ -54193,6 +54198,11 @@
   "type": "theme",
   "status": "candidate"
  },
+ "酿酒概念": {
+  "type": "theme",
+  "status": "candidate",
+  "radar": "2026-09-04·1源2日"
+ },
  "重卡出口": {
   "type": "theme",
   "status": "candidate"
@@ -54607,6 +54617,11 @@
   "status": "candidate",
   "radar": "2026-11-27·1源2日"
  },
+ "汽车一体化压铸": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-10-16·1源2日"
+ },
  "液冷散热产品": {
   "type": "unknown",
   "status": "candidate",
@@ -54791,20 +54806,5 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
- },
- "免税概念": {
-  "type": "theme",
-  "status": "candidate",
-  "radar": "2026-09-03·1源2日"
- },
- "酿酒概念": {
-  "type": "theme",
-  "status": "candidate",
-  "radar": "2026-09-04·1源2日"
- },
- "汽车一体化压铸": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-10-16·1源2日"
  }
 }
