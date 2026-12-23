@@ -54206,6 +54206,11 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "资源开采概念": {
+  "type": "theme",
+  "status": "candidate",
+  "radar": "2026-09-08·1源2日"
+ },
  "赛力斯产业链": {
   "type": "theme",
   "status": "candidate"
@@ -54510,6 +54515,11 @@
   "status": "candidate",
   "radar": "2026-08-19·1源2日"
  },
+ "价值股": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-08-19·1源2日"
+ },
  "企业管理软件": {
   "type": "unknown",
   "status": "candidate",
@@ -54664,6 +54674,11 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-11-27·1源2日"
+ },
+ "权重股": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-20·1源2日"
  },
  "汽车一体化压铸": {
   "type": "unknown",
@@ -54854,20 +54869,5 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
- },
- "价值股": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-08-19·1源2日"
- },
- "资源开采概念": {
-  "type": "theme",
-  "status": "candidate",
-  "radar": "2026-09-08·1源2日"
- },
- "权重股": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-20·1源2日"
  }
 }
