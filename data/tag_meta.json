@@ -10677,6 +10677,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "分红规划": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "分红计划": {
   "type": "catalyst",
   "status": "candidate",
@@ -11835,6 +11839,10 @@
   "llm": "claude-sonnet-5"
  },
  "拟建新项目": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
+ "拟投10亿扩产": {
   "type": "catalyst",
   "status": "candidate"
  },
@@ -18580,6 +18588,10 @@
   "status": "retired",
   "llm": "claude-sonnet-5"
  },
+ "财务总监变更": {
+  "type": "event",
+  "status": "candidate"
+ },
  "财富管理转型": {
   "type": "event",
   "status": "retired"
@@ -22742,6 +22754,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "一致行动协议": {
+  "type": "product",
+  "status": "candidate"
+ },
  "丁腈整合": {
   "type": "product",
   "status": "candidate"
@@ -23772,6 +23788,10 @@
   "status": "candidate"
  },
  "京东协同": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "京东注资追觅": {
   "type": "product",
   "status": "candidate"
  },
@@ -26642,6 +26662,10 @@
   "llm": "claude-sonnet-5"
  },
  "创可贴": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "创新基金": {
   "type": "product",
   "status": "candidate"
  },
@@ -30567,6 +30591,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "实控人俞浩": {
+  "type": "product",
+  "status": "candidate"
+ },
  "实控人俞浩（追觅）": {
   "type": "product",
   "status": "candidate"
@@ -31523,6 +31551,10 @@
   "status": "candidate"
  },
  "平陆运河": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "年夜饭预订": {
   "type": "product",
   "status": "candidate"
  },
@@ -34273,6 +34305,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "新能源重卡电驱": {
+  "type": "product",
+  "status": "candidate"
+ },
  "新能源铝材": {
   "type": "product",
   "status": "candidate"
@@ -35375,6 +35411,10 @@
   "status": "candidate"
  },
  "智能水表": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "智能激光除草机": {
   "type": "product",
   "status": "candidate"
  },
@@ -44316,6 +44356,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "组织架构调整": {
+  "type": "product",
+  "status": "candidate"
+ },
  "细分领先": {
   "type": "product",
   "status": "candidate"
@@ -46961,6 +47005,10 @@
   "status": "candidate"
  },
  "跨界磷化铟衬底": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "跨界算力": {
   "type": "product",
   "status": "candidate"
  },
@@ -54806,5 +54854,20 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
+ },
+ "价值股": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-08-19·1源2日"
+ },
+ "资源开采概念": {
+  "type": "theme",
+  "status": "candidate",
+  "radar": "2026-09-08·1源2日"
+ },
+ "权重股": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-20·1源2日"
  }
 }
