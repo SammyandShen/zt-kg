@@ -15863,6 +15863,10 @@
   "type": "event",
   "status": "retired"
  },
+ "拟投资普渡科技": {
+  "type": "event",
+  "status": "candidate"
+ },
  "拟投资燃机项目": {
   "type": "event",
   "status": "retired"
@@ -16644,6 +16648,10 @@
   "type": "event",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "拟转让子公司": {
+  "type": "event",
+  "status": "candidate"
  },
  "拟转让林地资产": {
   "type": "event",
@@ -18052,6 +18060,10 @@
   "type": "event",
   "status": "retired",
   "llm": "claude-sonnet-5"
+ },
+ "算力参股": {
+  "type": "event",
+  "status": "candidate"
  },
  "算力合作": {
   "type": "event",
@@ -20424,6 +20436,10 @@
   "status": "candidate"
  },
  "AI量子": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "AI金融应用": {
   "type": "product",
   "status": "candidate"
  },
@@ -28829,6 +28845,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "喜羊羊大电影": {
+  "type": "product",
+  "status": "candidate"
+ },
  "嘉链AI": {
   "type": "product",
   "status": "candidate"
@@ -30464,6 +30484,10 @@
   "status": "candidate"
  },
  "宇树": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "宇树机器人": {
   "type": "product",
   "status": "candidate"
  },
@@ -33559,6 +33583,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "整机产线投产": {
+  "type": "product",
+  "status": "candidate"
+ },
  "整车业务": {
   "type": "product",
   "status": "candidate",
@@ -35357,6 +35385,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "智能戒指": {
+  "type": "product",
+  "status": "candidate"
+ },
  "智能报关": {
   "type": "product",
   "status": "candidate"
@@ -35855,6 +35887,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "机器人交付": {
+  "type": "product",
+  "status": "candidate"
+ },
  "机器人产线": {
   "type": "product",
   "status": "candidate"
@@ -36015,6 +36051,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "机器人热管理": {
+  "type": "product",
+  "status": "candidate"
+ },
  "机器人焊接材料": {
   "type": "product",
   "status": "candidate"
@@ -36126,6 +36166,10 @@
   "llm": "claude-sonnet-5"
  },
  "机器人铝材": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "机器人铸件": {
   "type": "product",
   "status": "candidate"
  },
@@ -37815,6 +37859,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "汽车铝合金铸件": {
+  "type": "product",
+  "status": "candidate"
  },
  "汽车铝材": {
   "type": "product",
@@ -43891,6 +43939,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "精密冲压材料": {
+  "type": "product",
+  "status": "candidate"
+ },
  "精密冲压铁芯": {
   "type": "product",
   "status": "candidate"
@@ -43969,6 +44021,10 @@
   "status": "candidate"
  },
  "精密绕线": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "精密行星减速器": {
   "type": "product",
   "status": "candidate"
  },
@@ -44738,6 +44794,10 @@
   "status": "candidate"
  },
  "罗茨鼓风机": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "羊年IP": {
   "type": "product",
   "status": "candidate"
  },
@@ -45938,6 +45998,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "药用玻璃": {
+  "type": "product",
+  "status": "candidate"
+ },
  "药用玻璃包装": {
   "type": "product",
   "status": "candidate"
@@ -46452,6 +46516,10 @@
   "status": "candidate"
  },
  "调查结果进展关注": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "谐波减速器凸轮": {
   "type": "product",
   "status": "candidate"
  },
@@ -48070,6 +48138,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "重组方案调整": {
+  "type": "product",
+  "status": "candidate"
+ },
  "重组蛋白": {
   "type": "product",
   "status": "candidate",
@@ -48108,6 +48180,10 @@
   "status": "candidate"
  },
  "量子SIM": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "量子加密": {
   "type": "product",
   "status": "candidate"
  },
@@ -49661,6 +49737,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "镁合金压铸": {
+  "type": "product",
+  "status": "candidate"
+ },
  "镁合金结构件": {
   "type": "product",
   "status": "candidate"
@@ -50428,6 +50508,10 @@
   "status": "candidate"
  },
  "预灌封": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "预灌封注射器": {
   "type": "product",
   "status": "candidate"
  },
@@ -54869,5 +54953,10 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
+ },
+ "PEEK材料概念": {
+  "type": "theme",
+  "status": "candidate",
+  "radar": "2026-10-28·1源2日"
  }
 }
