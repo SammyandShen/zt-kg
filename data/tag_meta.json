@@ -52419,6 +52419,11 @@
   "type": "theme",
   "status": "candidate"
  },
+ "PEEK材料概念": {
+  "type": "theme",
+  "status": "candidate",
+  "radar": "2026-10-28·1源2日"
+ },
  "PPP概念": {
   "type": "theme",
   "status": "candidate"
@@ -54953,10 +54958,5 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
- },
- "PEEK材料概念": {
-  "type": "theme",
-  "status": "candidate",
-  "radar": "2026-10-28·1源2日"
  }
 }
