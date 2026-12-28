@@ -14893,6 +14893,10 @@
   "status": "retired",
   "llm": "claude-sonnet-5"
  },
+ "地产剥离": {
+  "type": "event",
+  "status": "candidate"
+ },
  "地产转型": {
   "type": "event",
   "status": "retired"
@@ -15965,6 +15969,10 @@
   "type": "event",
   "status": "retired",
   "llm": "claude-sonnet-5"
+ },
+ "拟收购上海板换": {
+  "type": "event",
+  "status": "candidate"
  },
  "拟收购两家液冷散热企业": {
   "type": "event",
@@ -19216,6 +19224,10 @@
   "status": "candidate"
  },
  "12英寸轻掺满产": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "12英寸送样": {
   "type": "product",
   "status": "candidate"
  },
@@ -22750,6 +22762,10 @@
   "status": "candidate"
  },
  "一体化": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "一体化交付": {
   "type": "product",
   "status": "candidate"
  },
@@ -32046,6 +32062,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "影像材料": {
+  "type": "product",
+  "status": "candidate"
+ },
  "影旅融合": {
   "type": "product",
   "status": "candidate"
@@ -32333,6 +32353,10 @@
   "status": "candidate"
  },
  "成人用品": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "成人用品材料": {
   "type": "product",
   "status": "candidate"
  },
@@ -32739,6 +32763,10 @@
   "status": "candidate"
  },
  "担保": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "拉幅定形机": {
   "type": "product",
   "status": "candidate"
  },
@@ -33858,6 +33886,10 @@
   "status": "candidate"
  },
  "新疆商业": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "新疆基地达产": {
   "type": "product",
   "status": "candidate"
  },
@@ -35417,6 +35449,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "智能政务一体机": {
+  "type": "product",
+  "status": "candidate"
+ },
  "智能无人装备": {
   "type": "product",
   "status": "candidate"
@@ -36278,6 +36314,10 @@
   "status": "candidate"
  },
  "板式家具机械": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "板式热交换器": {
   "type": "product",
   "status": "candidate"
  },
@@ -37143,6 +37183,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "氧化铁": {
+  "type": "product",
+  "status": "candidate"
  },
  "氧化铝": {
   "type": "product",
@@ -38592,6 +38636,10 @@
   "status": "candidate"
  },
  "海外注册": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "海外海工交付": {
   "type": "product",
   "status": "candidate"
  },
@@ -43015,6 +43063,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "碳酸酯溶剂": {
+  "type": "product",
+  "status": "candidate"
+ },
  "碳酸钡": {
   "type": "product",
   "status": "candidate"
@@ -43378,6 +43430,10 @@
   "llm": "claude-sonnet-5"
  },
  "稀土指标": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "稀土氧化物": {
   "type": "product",
   "status": "candidate"
  },
@@ -49304,6 +49360,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "锂电供需修复": {
+  "type": "product",
+  "status": "candidate"
+ },
  "锂电回收": {
   "type": "product",
   "status": "candidate",
@@ -49628,6 +49688,10 @@
   "status": "candidate"
  },
  "锑银矿": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "锑银矿开采过审": {
   "type": "product",
   "status": "candidate"
  },
