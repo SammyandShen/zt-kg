@@ -54827,6 +54827,11 @@
   "status": "candidate",
   "radar": "2026-11-27·1源2日"
  },
+ "信创国产化": {
+  "type": "unknown",
+  "status": "candidate",
+  "radar": "2026-11-27·1源2日"
+ },
  "光学光电": {
   "type": "unknown",
   "status": "candidate",
@@ -55166,10 +55171,5 @@
   "type": "unknown",
   "status": "candidate",
   "radar": "2026-08-12·1源2日"
- },
- "信创国产化": {
-  "type": "unknown",
-  "status": "candidate",
-  "radar": "2026-11-27·1源2日"
  }
 }
