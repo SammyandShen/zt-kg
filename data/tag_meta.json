@@ -10347,6 +10347,10 @@
   "type": "catalyst",
   "status": "candidate"
  },
+ "产能满负荷": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "产能爬坡": {
   "type": "catalyst",
   "status": "candidate",
@@ -12230,6 +12234,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "深投控增持": {
+  "type": "catalyst",
+  "status": "candidate"
+ },
  "深投控拟增持": {
   "type": "catalyst",
   "status": "candidate"
@@ -13085,6 +13093,10 @@
   "type": "catalyst",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "长春金控增持": {
+  "type": "catalyst",
+  "status": "candidate"
  },
  "门店智能化升级": {
   "type": "catalyst",
@@ -16018,6 +16030,10 @@
   "status": "retired",
   "llm": "claude-sonnet-5"
  },
+ "拟收购九冶股权": {
+  "type": "event",
+  "status": "candidate"
+ },
  "拟收购亘元新材": {
   "type": "event",
   "status": "candidate",
@@ -16749,6 +16765,10 @@
   "type": "event",
   "status": "retired"
  },
+ "控股股东终止减持": {
+  "type": "event",
+  "status": "candidate"
+ },
  "控股股东股份转让": {
   "type": "event",
   "status": "candidate"
@@ -16924,6 +16944,10 @@
  "收购嘉利股份": {
   "type": "event",
   "status": "retired"
+ },
+ "收购国城锂业股权": {
+  "type": "event",
+  "status": "candidate"
  },
  "收购完成": {
   "type": "event",
@@ -19790,6 +19814,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "AI创新成果": {
+  "type": "product",
+  "status": "candidate"
+ },
  "AI创新药": {
   "type": "product",
   "status": "candidate",
@@ -21370,6 +21398,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "IP全链路": {
+  "type": "product",
+  "status": "candidate"
+ },
  "IP孵化": {
   "type": "product",
   "status": "candidate"
@@ -21575,6 +21607,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "LPG": {
+  "type": "product",
+  "status": "candidate"
  },
  "LPG深加工": {
   "type": "product",
@@ -22133,6 +22169,10 @@
   "status": "candidate"
  },
  "PDF软件": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "PDH": {
   "type": "product",
   "status": "candidate"
  },
@@ -24441,6 +24481,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "保利集团": {
+  "type": "product",
+  "status": "candidate"
+ },
  "保险IT": {
   "type": "product",
   "status": "candidate"
@@ -24520,6 +24564,10 @@
   "status": "candidate"
  },
  "债转股": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "债转股增资": {
   "type": "product",
   "status": "candidate"
  },
@@ -24833,6 +24881,10 @@
   "llm": "claude-sonnet-5"
  },
  "光伏一体化": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "光伏事业部": {
   "type": "product",
   "status": "candidate"
  },
@@ -29405,6 +29457,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "埃及基地": {
+  "type": "product",
+  "status": "candidate"
+ },
  "城乡流通": {
   "type": "product",
   "status": "candidate"
@@ -29685,6 +29741,10 @@
   "status": "candidate"
  },
  "增雨防雹火箭": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "壁挂炉国补": {
   "type": "product",
   "status": "candidate"
  },
@@ -31481,6 +31541,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "工程总承包": {
+  "type": "product",
+  "status": "candidate"
+ },
  "工程搅拌": {
   "type": "product",
   "status": "candidate"
@@ -31904,6 +31968,10 @@
   "status": "candidate"
  },
  "康养冬游": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "康养器材": {
   "type": "product",
   "status": "candidate"
  },
@@ -32847,6 +32915,10 @@
   "status": "candidate"
  },
  "担保": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "担保逾期化解": {
   "type": "product",
   "status": "candidate"
  },
@@ -39214,6 +39286,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "液晶专显": {
+  "type": "product",
+  "status": "candidate"
+ },
  "液晶光开关": {
   "type": "product",
   "status": "candidate"
@@ -39255,6 +39331,10 @@
   "status": "candidate"
  },
  "淀粉糖": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "淘锡坑钨矿改扩建": {
   "type": "product",
   "status": "candidate"
  },
@@ -46387,6 +46467,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "融资担保": {
+  "type": "product",
+  "status": "candidate"
+ },
  "融资租赁": {
   "type": "product",
   "status": "candidate"
@@ -47509,6 +47593,10 @@
   "type": "product",
   "status": "candidate",
   "llm": "claude-sonnet-5"
+ },
+ "轨交计轴": {
+  "type": "product",
+  "status": "candidate"
  },
  "轨交设备": {
   "type": "product",
@@ -48799,6 +48887,10 @@
   "status": "candidate",
   "llm": "claude-sonnet-5"
  },
+ "钢铁冶金产品": {
+  "type": "product",
+  "status": "candidate"
+ },
  "钢铁智能化": {
   "type": "product",
   "status": "candidate"
@@ -48907,6 +48999,10 @@
   "type": "product",
   "status": "candidate"
  },
+ "钼矿扩能": {
+  "type": "product",
+  "status": "candidate"
+ },
  "钼矿整合": {
   "type": "product",
   "status": "candidate"
@@ -48920,6 +49016,10 @@
   "status": "candidate"
  },
  "钼钨金属": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "钼铁": {
   "type": "product",
   "status": "candidate"
  },
@@ -50310,6 +50410,10 @@
   "status": "candidate"
  },
  "隔膜": {
+  "type": "product",
+  "status": "candidate"
+ },
+ "隔膜盈利修复": {
   "type": "product",
   "status": "candidate"
  },
@@ -53817,6 +53921,10 @@
   "status": "candidate"
  },
  "有机硅概念": {
+  "type": "theme",
+  "status": "candidate"
+ },
+ "有色金属产业链": {
   "type": "theme",
   "status": "candidate"
  },
